@@ -2,6 +2,8 @@
 
 A modern, responsive real estate advisory website built with Next.js and TypeScript, designed to connect property buyers with expert advisors across India.
 
+# Live Link - https://propsoch-gray.vercel.app/
+
 ## About This Website
 
 Propsoch is a comprehensive real estate advisory platform that revolutionizes the property buying experience. Our platform connects intelligent homebuyers with certified property advisors who provide end-to-end guidance, from property search to final transaction. We focus on quality over quantity, ensuring every property visit is meaningful and every negotiation is optimized.
